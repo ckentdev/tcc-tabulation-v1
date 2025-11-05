@@ -1,0 +1,1 @@
+<?php $config='4'; echo $config; ?>

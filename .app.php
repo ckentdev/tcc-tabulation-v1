@@ -1,0 +1,1 @@
+<?php $status='0'; echo $status; ?>
